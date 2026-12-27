@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261227-r2](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20261227-r2) | 2026-12-27 | [`6bdce2d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6bdce2d3e53f35b3bed209688bffe83c0757b272) | tu: reserve heap budget before allocating BO | Vulkan 1.4.370 |
 | [v27.0.0-20261227](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20261227) | 2026-12-27 | [`6bdce2d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6bdce2d3e53f35b3bed209688bffe83c0757b272) | tu: reserve heap budget before allocating BO | Vulkan 1.4.370 |
 | [v27.0.0-20261227-r3](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20261227-r3) | 2026-12-27 | [`6bdce2d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6bdce2d3e53f35b3bed209688bffe83c0757b272) | tu: reserve heap budget before allocating BO | Vulkan 1.4.370 |
 | [v27.0.0-20261227-r2](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20261227-r2) | 2026-12-27 | [`41c6f6e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/41c6f6ecd3991da0cbad71a7ef5e29d01357e224) | r300: fix few clang-format warnigns | Vulkan 1.4.370 |

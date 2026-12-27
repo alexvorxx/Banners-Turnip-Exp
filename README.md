@@ -138,7 +138,7 @@ The A8xx recipe above plus the A722 entry, in one driver that runs on every Adre
 | **Commit title** | tu: reserve heap budget before allocating BO |
 | **Build date** | 20261227 |
 | **Downloads** | X11 / AdrenoTools: 5 ZIPs · Bannerlator Wayland: 5 ZIPs · Linux runtime: 5 ZIPs |
-| **Release** | [v27.0.0-20261227](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20261227) |
+| **Release** | [v27.0.0-20261227-r2](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20261227-r2) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -148,7 +148,7 @@ The A8xx recipe above plus the A722 entry, in one driver that runs on every Adre
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
-| [v27.0.0-20261227](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20261227) | 2026-12-27 | [`6bdce2d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6bdce2d3e53f35b3bed209688bffe83c0757b272) | tu: reserve heap budget before allocating BO | Vulkan 1.4.370 |
+| [v27.0.0-20261227-r2](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20261227-r2) | 2026-12-27 | [`6bdce2d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6bdce2d3e53f35b3bed209688bffe83c0757b272) | tu: reserve heap budget before allocating BO | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
