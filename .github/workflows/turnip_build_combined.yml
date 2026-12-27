@@ -451,6 +451,29 @@ jobs:
           chmod +x build_turnip_linux.sh
           ./build_turnip_linux.sh
 
+      - name: Save Mesa patch diff
+        if: always()
+        env:
+          MESA_COMMIT: ${{ needs.resolve.outputs.commit }}
+        run: |
+          if [ -d linux_workdir/mesa/.git ]; then
+            cd linux_workdir/mesa
+            # 
+            git diff --binary "$MESA_COMMIT" > "$GITHUB_WORKSPACE/linux_workdir/mesa-patches-linux.diff"
+            echo "Saved patch diff: $(wc -c < "$GITHUB_WORKSPACE/linux_workdir/mesa-patches-linux.diff") bytes"
+          else
+            echo "mesa git tree not found — build probably failed before checkout"
+          fi
+
+      - name: Upload Mesa patch diff
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mesa-patches-linux-${{ matrix.variant }}
+          path: linux_workdir/mesa-patches-linux.diff
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Verify Linux ZIP
         env:
           ZIP_NAME: ${{ steps.names.outputs.zip }}
