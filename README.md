@@ -138,7 +138,7 @@ The A8xx recipe above plus the A722 entry, in one driver that runs on every Adre
 | **Commit title** | jay: Fix jay_is_null() for collect defs |
 | **Build date** | 20270101 |
 | **Downloads** | X11 / AdrenoTools: 5 ZIPs · Bannerlator Wayland: 5 ZIPs · Linux runtime: 5 ZIPs |
-| **Release** | [v27.0.0-20270101](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20270101) |
+| **Release** | [v27.0.0-20270101](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20270101) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -148,10 +148,7 @@ The A8xx recipe above plus the A722 entry, in one driver that runs on every Adre
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
-| [v27.0.0-20270101](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20270101) | 2027-01-01 | [`c6a080d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6a080ddd9ec2ab096cc7ead97fe4dca7eb892e6) | jay: Fix jay_is_null() for collect defs | Vulkan 1.4.370 |
-| [v27.0.0-20261231-r5](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20261231-r5) | 2026-12-31 | [`388fffb`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/388fffb96de1abc452a656fc4dea4d5733f412ff) | anv: Advertise VK_KHR_shader_abort | Vulkan 1.4.370 |
-| [v27.0.0-20261231-r4](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20261231-r4) | 2026-12-31 | [`44945d7`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/44945d704522ab12da29e6ab039c437337e2ee10) | aco: allow MI100 | Vulkan 1.4.370 |
-| [v27.0.0-20261231-r2](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20261231-r2) | 2026-12-31 | [`995ba81`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/995ba814553dbc124d9f841f550d9ce210f865f5) | radv: only enable threaded submit when a queue needs it | Vulkan 1.4.370 |
+| [v27.0.0-20270101](https://github.com/alexvorxx/Banners-Turnip-Exp/releases/tag/v27.0.0-20270101) | 2027-01-01 | [`c6a080d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6a080ddd9ec2ab096cc7ead97fe4dca7eb892e6) | jay: Fix jay_is_null() for collect defs | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
